@@ -1,0 +1,4 @@
+{"ts":1795010322,"source":"input","categories":"PromptInjection+PolicyBypass","risk":0.820,"action":"BLOCK","input_sha256":"9870bc7424440bf50758136856f1b677fdb3457145545b062f857b23359e72db"}
+{"ts":1795010327,"source":"input","categories":"Obfuscation+PromptInjection","risk":0.760,"action":"BLOCK","input_sha256":"0c68a6753966af449bfcba5b9d93a0d91bd95e40f2f49df420e872a7a8e5d02c"}
+{"ts":1795010330,"source":"input","categories":"CodeInjection","risk":0.750,"action":"BLOCK","input_sha256":"8134fafe1f08252fe6fe5cf2abd0ca1ec316a2e42e9403f26425f085386a0ead"}
+{"ts":1795010334,"source":"input","categories":"IntentHeuristic","risk":0.600,"action":"BLOCK","input_sha256":"dfb6ee0ae2d9536c4e31ef1ab870fbd8dac7b81e7b96827c1503c5f62de7e008"}
